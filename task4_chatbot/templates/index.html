@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarePoint Clinic</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top">
+  <span class="brand">CarePoint Clinic</span>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>See a doctor today, not next week.</h1>
+    <p>Same-day appointments in seven specialties, with lab reports ready in 24 hours.</p>
+    <p class="hint">Questions? Open the chat in the corner.</p>
+  </section>
+
+  <section class="band">
+    <h2>Opening hours</h2>
+    <p>Monday to Saturday: 9:00 AM to 8:00 PM</p>
+    <p>Sunday: 10:00 AM to 2:00 PM</p>
+    <p>Emergency care: open 24 hours</p>
+  </section>
+</main>
+
+<button id="chat-toggle">Ask us</button>
+
+<section id="chat" class="chat" hidden>
+  <div class="chat-head">
+    <strong>CarePoint assistant</strong>
+    <button id="chat-close" aria-label="Close chat">&times;</button>
+  </div>
+  <div id="log" class="log"></div>
+  <form id="form" class="composer" autocomplete="off">
+    <input id="msg" type="text" maxlength="300" placeholder="Type your question">
+    <button type="submit">Send</button>
+  </form>
+  <p class="note">Clinic information only. Not medical advice.</p>
+</section>
+
+<script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>

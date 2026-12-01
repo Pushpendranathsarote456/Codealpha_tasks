@@ -1,0 +1,98 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening", "hello there", "is anyone there"],
+      "responses": [
+        "Hello! Welcome to CarePoint Clinic. I can help with appointments, doctors, timings, fees and more. What do you need?",
+        "Hi there! Ask me about appointments, doctors, timings or reports."
+      ]
+    },
+    {
+      "tag": "appointment_book",
+      "patterns": ["book an appointment", "i want to see a doctor", "how do i schedule a visit", "make an appointment", "can i book a slot", "schedule a consultation", "appointment booking", "get a slot with a doctor", "how can i get an appointment", "reserve a time with the doctor", "i would like to book a visit", "book a visit with a doctor"],
+      "responses": [
+        "You can book online at carewell.example/book, call 1800-123-4567, or visit the front desk. Please keep your phone number and preferred time ready."
+      ]
+    },
+    {
+      "tag": "appointment_cancel",
+      "patterns": ["cancel my appointment", "reschedule appointment", "change my appointment time", "i cannot come to my slot", "postpone my visit", "move my booking"],
+      "responses": [
+        "To cancel or reschedule, call 1800-123-4567 or use the Manage Booking page at least 4 hours before your slot. No charge for changes made in time."
+      ]
+    },
+    {
+      "tag": "timings",
+      "patterns": ["what are your timings", "opening hours", "when are you open", "clinic hours", "is the clinic open on sunday", "working hours", "closing time", "what time do you open in the morning", "what time does the clinic close", "opening time"],
+      "responses": [
+        "OPD: Mon-Sat, 9:00 AM to 8:00 PM. Sunday: 10:00 AM to 2:00 PM. Emergency care is open 24x7."
+      ]
+    },
+    {
+      "tag": "doctors",
+      "patterns": ["which doctors are available", "list of doctors", "do you have a cardiologist", "i need a dermatologist", "specialists available", "pediatrician available", "doctor availability"],
+      "responses": [
+        "We have General Medicine, Cardiology, Dermatology, Pediatrics, Orthopedics, Gynecology and ENT. Tell me the specialty and I will point you to the booking page."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["consultation fee", "how much does a visit cost", "doctor charges", "what is the price of a checkup", "fees for specialist", "cost of consultation", "what do you charge", "how much do you charge for a consultation", "visit charges"],
+      "responses": [
+        "General consultation: Rs. 500. Specialist consultation: Rs. 800. Follow-up within 7 days is free."
+      ]
+    },
+    {
+      "tag": "reports",
+      "patterns": ["how do i get my lab report", "download my reports", "test results ready", "when will my report come", "blood test report", "collect my report"],
+      "responses": [
+        "Most lab reports are ready in 24 hours. Download them from the Patient Portal with your patient ID, or collect them from the lab counter."
+      ]
+    },
+    {
+      "tag": "insurance",
+      "patterns": ["do you accept insurance", "cashless treatment", "which insurance is accepted", "health insurance claim", "mediclaim", "tpa list"],
+      "responses": [
+        "We accept most major insurers with cashless treatment. Bring your insurance card and a photo ID. The desk can confirm your plan on arrival."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": ["where is the clinic", "clinic address", "how to reach you", "location of hospital", "directions to the clinic", "is there parking"],
+      "responses": [
+        "CareWell Clinic, 12 Lake Road, Central City. Free parking is available behind the building."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": ["this is an emergency", "chest pain", "someone is not breathing", "ambulance needed", "i need urgent help", "severe bleeding", "accident emergency"],
+      "responses": [
+        "This sounds urgent. Call our 24x7 emergency line 1800-911-0000 or your local emergency number right now. Do not wait for a chat reply."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact number", "phone number of clinic", "email address", "how can i talk to someone", "customer care", "reach support", "how can i email the clinic", "email you", "send an email to the clinic"],
+      "responses": [
+        "Phone: 1800-123-4567 (8 AM to 8 PM). Email: care@carewell.example."
+      ]
+    },
+    {
+      "tag": "health_checkup",
+      "patterns": ["full body checkup", "health package", "master health check", "annual health screening", "preventive checkup", "diabetes screening package"],
+      "responses": [
+        "We offer Basic (Rs. 1,499), Advanced (Rs. 3,499) and Senior Citizen (Rs. 2,999) health packages. Fasting for 10 hours is required."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "thanks", "thank you", "that is all", "ok thanks"],
+      "responses": [
+        "You are welcome! Take care and stay healthy.",
+        "Glad to help. Goodbye!"
+      ]
+    }
+  ],
+  "fallback": "Sorry, I did not understand that. Try asking about appointments, doctors, timings, fees or reports, or call 1800-123-4567."
+}
